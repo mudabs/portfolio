@@ -2,6 +2,16 @@ import { ArrowRight, ExternalLink, Github } from "lucide-react";
 
 const projects = [
   {
+    id: 7,
+    title: "AgentShield",
+    description:
+      "Gives an AI agent a wallet, not a blank cheque. The agent's funds sit in a Solidity vault on Monad Testnet that enforces the owner's rules on every payment: approved recipients only, per-payment and daily limits, instant pause, and a public receipt for each transaction. Includes plain-language payments via LLMs, EIP-712 signed mandates, an x402 guard for API payments, a public \"Break the Agent\" arena, and an MCP server for Claude, Cursor and VS Code. Built for the Monad Metropolis Hackathon.",
+    image: "/projects/agentshield.png",
+    tags: ["Solidity", "Monad", "Next.js", "wagmi + viem", "MCP", "Hardhat"],
+    demoUrl: "https://agentshield.munashemudabura.com",
+    githubUrl: "https://github.com/mudabs/AgentShield",
+  },
+  {
     id: 6,
     title: "Proctor",
     description:
