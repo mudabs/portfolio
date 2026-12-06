@@ -2,6 +2,16 @@ import { ArrowRight, ExternalLink, Github } from "lucide-react";
 
 const projects = [
   {
+    id: 9,
+    title: "SourceTour",
+    description:
+      "Turns any GitHub repository into an interactive architecture diagram. Paste a repo URL and SourceTour reads its file tree, README and sampled source with OpenAI, then draws the main components and how they connect, with an explanation of the system. Each component links straight to its code. Supports private repositories with your own token and exports to PNG or Mermaid. Built on the open-source GitDiagram (MIT).",
+    image: "/projects/sourcetour.jpg",
+    tags: ["Next.js", "TypeScript", "OpenAI", "Mermaid", "Cloudflare R2", "Redis"],
+    demoUrl: "https://sourcetour.vercel.app/",
+    githubUrl: "https://github.com/mudabs/SourceTour",
+  },
+  {
     id: 8,
     title: "Mchengeti Security Services",
     description:
