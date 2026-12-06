@@ -42,16 +42,6 @@ const projects = [
     githubUrl: "https://github.com/mudabs/EventShare",
   },
   {
-    id: 1,
-    title: "Realtime Chat App",
-    description:
-      "A TypeScript-based real-time chat application built with React, Supabase, and Tailwind CSS. Supports authentication, one-on-one messaging, and live updates via Supabase Realtime. Deployed on a personal VPS (AlmaLinux) and uses web sockets.",
-    image: "/projects/realtimechatapp.png",
-    tags: ["React", "TypeScript", "Supabase", "TailwindCSS", "VPS Deployment"],
-    demoUrl: "https://realtimechat.munashemudabura.com/",
-    githubUrl: "https://github.com/mudabs/realtime-chat-app",
-  },
-  {
     id: 2,
     title: "Scribe Inventory Management",
     description:
