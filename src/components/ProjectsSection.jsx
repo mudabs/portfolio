@@ -2,6 +2,16 @@ import { ArrowRight, ExternalLink, Github } from "lucide-react";
 
 const projects = [
   {
+    id: 8,
+    title: "Mchengeti Security Services",
+    description:
+      "A client website for a private security company in Zvishavane, Zimbabwe. A scroll-driven hero turns a guard through 33 pre-decoded frames drawn to canvas with eased, cross-faded playback beside a Three.js glass shield. Includes service detail dialogs, coverage and testimonials, tap-to-call and WhatsApp links, and an enquiry form that emails the control room through Resend. Fully responsive, with a dedicated portrait-tablet layout and reduced-motion support.",
+    image: "/projects/mchengeti.jpg",
+    tags: ["Next.js", "React", "Three.js", "Canvas", "Resend", "Vercel"],
+    demoUrl: "https://mchengeti.vercel.app",
+    githubUrl: "https://github.com/mudabs/mchengeti",
+  },
+  {
     id: 7,
     title: "AgentShield",
     description:
